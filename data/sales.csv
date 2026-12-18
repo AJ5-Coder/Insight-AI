@@ -1,0 +1,11 @@
+date,product,category,quantity,price,region
+2026-01-01,Laptop,Electronics,3,800,North
+2026-01-02,Mouse,Accessories,10,25,South
+2026-01-03,Keyboard,Accessories,5,50,North
+2026-01-04,Monitor,Electronics,4,300,East
+2026-01-05,Laptop,Electronics,2,800,West
+2026-01-06,Mouse,Accessories,8,25,East
+2026-01-07,Keyboard,Accessories,6,50,South
+2026-01-08,Monitor,Electronics,3,300,North
+2026-01-09,Laptop,Electronics,5,800,East
+2026-01-10,Mouse,Accessories,12,25,West
